@@ -8,6 +8,7 @@ nodemon should be installed globally
 babel-node should be installed globally
 
 **Instructions:**  
+Add configuration like server port and mongodb url in server/config.js  
 npm install  
 npm run start  
 
