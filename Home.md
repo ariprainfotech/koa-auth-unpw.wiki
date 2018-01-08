@@ -9,7 +9,7 @@ babel-node should be installed globally
 
 **Instructions:**  
 npm install (To install all dependencies)  
-Add configuration like server port and mongodb url in server/config.js 
+Add configuration like server port and mongodb url in server/config.js  
 npm run start (to run server on configured port)   
 
 On login to http://localhost:port you would see a login page  
